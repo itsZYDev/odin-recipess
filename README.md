@@ -1,0 +1,1 @@
+write introduction describing what the current project is and what skills you will have demonstrated once you have compelted it. you can also do this as self-reflection at the ewnd of the project which is a good way to review what you have learned.
